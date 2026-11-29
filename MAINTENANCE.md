@@ -6,18 +6,14 @@ This site is built using **Zola** (a static site generator) and follows an ultra
 
 ## 1. Design Philosophy & Styling
 
-- **HTML-First & Lightweight**: No external CSS frameworks, no Google Fonts, no Font Awesome icon bundles, and no JavaScript libraries, lightboxes, or theme switchers.
-- **Typography**: Uses the Inter typeface via Google Fonts with system sans-serif fallbacks for crisp, modern legibility (18px base font size, 1.4 body line height, #444444 text color, tighter 1.2 heading line height with scaled proportions from h1 down to h6).
-- **Layout Container**: All pages are centered within a clean `max-width: 800px; margin: 0 auto; padding: 1rem;` container, ensuring comfortable line lengths on desktop and automatic responsiveness on mobile devices.
-- **Navigation & Permanent Footer**:
-  - The top navigation in `templates/base.html` provides simple pipe-separated links followed by an `<hr>`.
-  - The permanent footer is right-aligned at the bottom of every page:
-    ```html
-    <hr>
-    <footer>
-        <p style="text-align: right;">sahib &lt;3</p>
-    </footer>
-    ```
+- **Swiss / Neo-Grotesque Contemporary & Lightweight**: Fast, minimal, no bloated third-party CSS frameworks, no JavaScript libraries. Built with clean, custom SCSS compiled directly by Zola (`sass/main.scss` -> `public/main.css`).
+- **Typography**: Uses the Inter typeface via Google Fonts with system sans-serif fallbacks for crisp legibility (17px base size, responsive `clamp()` heading scale, tight line-height, and monospace accents for dates/metadata).
+- **Layout Container**: Centered within `max-width: 820px; margin: 0 auto;`, with fluid mobile padding.
+- **Mobile First & Responsive**:
+  - Breakpoints at `640px` and `380px` ensuring comfortable touch targets, single-column project grids, flex-wrapping headers, and responsive table adaptation so photo grids never cramp on narrow phone screens.
+- **Navigation & Footer**:
+  - The split header in `templates/base.html` aligns brand on the left and organized nav links on the right.
+  - The footer features a balanced split with designer focus on the left and `sahib <3` on the right.
 
 ---
 
@@ -25,7 +21,7 @@ This site is built using **Zola** (a static site generator) and follows an ultra
 
 ### Aspect Ratio & Cropping
 - **Default 4:3 Crop**: Full-width project images and gallery grid thumbnails are styled with `aspect-ratio: 4 / 3; object-fit: cover;` to maintain uniform 4:3 framing.
-- **Click to Enlarge**: All images are wrapped in `<a href="..." target="_blank">` so clicking any image opens the raw, uncropped file in a new browser tab at its original aspect ratio and full resolution.
+- **Click to Enlarge (Lightbox)**: Clicking any image opens an in-place, full-screen lightbox overlay at original uncropped resolution with smooth backdrop blur. It closes on click, tap, or pressing the `Escape` key. No external browser tabs are opened.
 - **Small Icons**: Inline utility icons (e.g. Creative Commons license icons) explicitly use `width="20"` so they remain natural size and are never forced into 4:3 blocks.
 
 ### The "Humane Enough" Exception

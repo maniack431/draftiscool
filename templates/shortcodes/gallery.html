@@ -2,7 +2,7 @@
 {% for img in images %}
 {% if loop.index0 % 3 == 0 %}<tr>{% endif %}
 <td>
-  <a href="{{ dir ~ img }}" target="_blank">
+  <a href="{{ dir ~ img }}">
     <div class="crop">
       <img src="{{ dir ~ img }}" alt="{{ img }}">
     </div>

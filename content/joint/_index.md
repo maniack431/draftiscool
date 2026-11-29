@@ -4,7 +4,7 @@ description = "An Open Ecosystem for Micro-Architecture"
 template = "project-light.html"
 +++
 
-<a href="/img/joint/pilot2.jpg" target="_blank"><img width="800" src="/img/joint/pilot2.jpg" alt="" /></a> <br> 
+<a href="/img/joint/pilot2.jpg"><img width="800" src="/img/joint/pilot2.jpg" alt="Joint Pilot Assembly" /></a> <br> 
 <a href="https://draft.is-cool.dev/joint">Joint</a> © 2026 by <a href="https://draft.is-cool.dev/about">Sahib Singh</a> is licensed under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a><a href="https://mirrors.creativecommons.org/presskit/icons/cc.svg" target="_blank"><img width="20" src="https://mirrors.creativecommons.org/presskit/icons/cc.svg" alt="CC"></a><a href="https://mirrors.creativecommons.org/presskit/icons/by.svg" target="_blank"><img width="20" src="https://mirrors.creativecommons.org/presskit/icons/by.svg" alt="BY"></a><a href="https://mirrors.creativecommons.org/presskit/icons/nc.svg" target="_blank"><img width="20" src="https://mirrors.creativecommons.org/presskit/icons/nc.svg" alt="NC"></a><a href="https://mirrors.creativecommons.org/presskit/icons/sa.svg" target="_blank"><img width="20" src="https://mirrors.creativecommons.org/presskit/icons/sa.svg" alt="SA"></a>
 
 
@@ -34,19 +34,19 @@ To prove the system’s true flexibility, the hardware was then applied to other
 
 <table>
 <tr>
-  <td><a href="/img/joint/1-2.jpg" target="_blank"><div class="crop" style="overflow:hidden;"><img src="/img/joint/1-2.jpg" alt="Image 1" style="width:100%;height:100%;object-fit:cover;"></div></a></td>
-  <td><a href="/img/joint/1-3.jpg" target="_blank"><div class="crop" style="overflow:hidden;"><img src="/img/joint/1-3.jpg" alt="Image 2" style="width:100%;height:100%;object-fit:cover;"></div></a></td>
-  <td><a href="/img/joint/1-4.jpg" target="_blank"><div class="crop" style="overflow:hidden;"><img src="/img/joint/1-4.jpg" alt="Image 3" style="width:100%;height:100%;object-fit:cover;"></div></a></td>
+  <td><a href="/img/joint/1-2.jpg"><div class="crop" style="overflow:hidden;"><img src="/img/joint/1-2.jpg" alt="Joint Prototype 1" style="width:100%;height:100%;object-fit:cover;"></div></a></td>
+  <td><a href="/img/joint/1-3.jpg"><div class="crop" style="overflow:hidden;"><img src="/img/joint/1-3.jpg" alt="Joint Prototype 2" style="width:100%;height:100%;object-fit:cover;"></div></a></td>
+  <td><a href="/img/joint/1-4.jpg"><div class="crop" style="overflow:hidden;"><img src="/img/joint/1-4.jpg" alt="Joint Prototype 3" style="width:100%;height:100%;object-fit:cover;"></div></a></td>
 </tr>
 <tr>
-  <td><a href="/img/joint/1-5.jpg" target="_blank"><div class="crop" style="overflow:hidden;"><img src="/img/joint/1-5.jpg" alt="Image 4" style="width:100%;height:100%;object-fit:cover;"></div></a></td>
-  <td><a href="/img/joint/1-6.jpg" target="_blank"><div class="crop" style="overflow:hidden;"><img src="/img/joint/1-6.jpg" alt="Image 5" style="width:100%;height:100%;object-fit:cover;"></div></a></td>
-  <td><a href="/img/joint/1-7.jpg" target="_blank"><div class="crop" style="overflow:hidden;"><img src="/img/joint/1-7.jpg" alt="Image 6" style="width:100%;height:100%;object-fit:cover;"></div></a></td>
+  <td><a href="/img/joint/1-5.jpg"><div class="crop" style="overflow:hidden;"><img src="/img/joint/1-5.jpg" alt="Joint Prototype 4" style="width:100%;height:100%;object-fit:cover;"></div></a></td>
+  <td><a href="/img/joint/1-6.jpg"><div class="crop" style="overflow:hidden;"><img src="/img/joint/1-6.jpg" alt="Joint Prototype 5" style="width:100%;height:100%;object-fit:cover;"></div></a></td>
+  <td><a href="/img/joint/1-7.jpg"><div class="crop" style="overflow:hidden;"><img src="/img/joint/1-7.jpg" alt="Joint Prototype 6" style="width:100%;height:100%;object-fit:cover;"></div></a></td>
 </tr>
 <tr>
-  <td><a href="/img/joint/1-8.jpg" target="_blank"><div class="crop" style="overflow:hidden;"><img src="/img/joint/1-8.jpg" alt="Image 7" style="width:100%;height:100%;object-fit:cover;"></div></a></td>
-  <td><a href="/img/joint/1-9.jpg" target="_blank"><div class="crop" style="overflow:hidden;"><img src="/img/joint/1-9.jpg" alt="Image 8" style="width:100%;height:100%;object-fit:cover;"></div></a></td>
-  <td><a href="/img/joint/1-10.jpg" target="_blank"><div class="crop" style="overflow:hidden;"><img src="/img/joint/1-10.jpg" alt="Image 9" style="width:100%;height:100%;object-fit:cover;"></div></a></td>
+  <td><a href="/img/joint/1-8.jpg"><div class="crop" style="overflow:hidden;"><img src="/img/joint/1-8.jpg" alt="Joint Prototype 7" style="width:100%;height:100%;object-fit:cover;"></div></a></td>
+  <td><a href="/img/joint/1-9.jpg"><div class="crop" style="overflow:hidden;"><img src="/img/joint/1-9.jpg" alt="Joint Prototype 8" style="width:100%;height:100%;object-fit:cover;"></div></a></td>
+  <td><a href="/img/joint/1-10.jpg"><div class="crop" style="overflow:hidden;"><img src="/img/joint/1-10.jpg" alt="Joint Prototype 9" style="width:100%;height:100%;object-fit:cover;"></div></a></td>
 </tr>
 </table>
 
