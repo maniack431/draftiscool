@@ -4,7 +4,7 @@ description = "A Playful Act Of Building, Discovery, And Interaction."
 template = "project-light.html"
 +++
 
-<a href="/img/playstruct/b1.jpg"><img width="800" src="/img/playstruct/b1.jpg" alt="PlayStruct Hero" /></a>
+<a href="/img/thumbnail/agricraft.jpg"><img width="800" src="/img/thumbnail/agricraft.jpg" alt="PlayStruct Hero" /></a>
 
 
 ### INTRODUCTION
