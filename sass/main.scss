@@ -171,7 +171,7 @@ code, kbd {
 }
 
 .nav-heart {
-    color: #888888;
+    color: #ff0073;
     font-weight: 400;
     font-size: 0.95em;
     margin-left: 2px;
@@ -367,6 +367,12 @@ img[width="800"], td img, .crop img {
 .crop {
     width: 100%;
     aspect-ratio: 4 / 3;
+    overflow: hidden;
+}
+
+.crop_p {
+    width: 100%;
+    aspect-ratio: 3 / 4;
     overflow: hidden;
 }
 

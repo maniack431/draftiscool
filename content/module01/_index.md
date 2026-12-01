@@ -6,7 +6,7 @@ template = "project-light.html"
 
 <a href="/img/module01/mod01_15.jpg"><img width="800" src="/img/module01/mod01_15.jpg" alt="Module 01 Hero" /></a>
 
-### INTRODUCTION
+### Introduction
 
 Module 01 is a modular public seating system designed for scalability, industrial repeatability, and structural durability. Utilizing recycled multi-layer plastics (MLP), the system functions as standalone seating or aggregates into extensive, site-specific configurations.
 
