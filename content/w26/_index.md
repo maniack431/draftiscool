@@ -73,7 +73,7 @@ Guided by these constraints, the visitor journey was choreographed as a delibera
 This exhibition was a collaborative effort in which I worked alongside Dinesh Abiram, the Exhibition Coordinator for the Faculty of Design and a professor specializing in semiotics and image studies. The show was executed in partnership with CEPT Exhibitions, led by Jay Thakkar, and the CEPT Workshop, led by Kaulav Bhagat, alongside on-site facilitators Mohd. Juned and Haarit Agarwal. Within this framework, I anchored the day-to-day design and execution for the Faculty of Design, authoring the spatial narrative, producing the architectural plans and layout drawings, directing the physical setup and fixture logistics for smooth operations, and serving as the primary link coordinating across faculty members, technical teams, and roughly 400 exhibiting students.
 
 
-#### For More Information and Images [Click here](/w26/exhibition) <br>
+<!-- #### For More Information and Images [Click here](/w26/exhibition) <br> -->
 
 
 
