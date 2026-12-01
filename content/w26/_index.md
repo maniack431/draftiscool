@@ -12,8 +12,8 @@ The Faculty of Design’s Winter Exhibition is a large-scale showcase for roughl
 
 <table>
 <tr>
-  <td><a href="/img/w26/jpg/8.jpg"><div class="crop" style="overflow:hidden;" ><img src="/img/w26/jpg/8.jpg" alt="Layout Floor 0" style="width:100%;height:100%;object-fit:cover;"></div></a></td>
-  <td><a href="/img/w26/jpg/3.jpg"><div class="crop" style="overflow:hidden;"><img src="/img/w26/jpg/3.jpg" alt="Layout Floor 1" style="width:100%;height:100%;object-fit:cover;"></div></a></td>
+  <td><a href="/img/w26/jpg/8.jpg"><div class="crop" style="overflow:hidden;" ><img src="/img/w26/jpg/8.jpg" alt="Exhibit: You Had To Be There" style="width:100%;height:100%;object-fit:cover;"></div></a></td>
+  <td><a href="/img/w26/jpg/3.jpg"><div class="crop" style="overflow:hidden;"><img src="/img/w26/jpg/3.jpg" alt="Exhibit: (Not So) Simple Product Design" style="width:100%;height:100%;object-fit:cover;"></div></a></td>
 </tr>
 
 </table>
