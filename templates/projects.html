@@ -1,15 +1,25 @@
-{% extends "base.html" %} {% block content %}
+{% extends "base.html" %}
 
-<h1>Work</h1>
+{% block content %}
 
-<ul>
-    <li><a href="{{ get_url(path='@/joint/_index.md') }}">Joint</a></li>
-    <li><a href="{{ get_url(path='@/humane_enough/_index.md') }}">Humane Enough?</a></li>
-    <li><a href="{{ get_url(path='@/module01/_index.md') }}">Module 01</a></li>
-    <li><del>Pack 01</del></li>
-    <li><del>Piece of Shit</del></li>
-    <li><del>Identity</del></li>
-    <li><del>Draft.</del></li>
-</ul>
+<header class="project-header">
+    <div class="project-kicker">
+        <a class="back-link" href="{{ get_url(path='') }}">← Wanderings</a>
+    </div>
+    <h1>Work</h1>
+    <p class="project-lead">Index of active works &amp; archived experiments.</p>
+</header>
+
+<section class="work-index">
+    <ul class="work-list">
+        <li><a href="{{ get_url(path='@/joint/_index.md') }}">Joint ↗</a></li>
+        <li><a href="{{ get_url(path='@/humane_enough/_index.md') }}">Humane Enough? ↗</a></li>
+        <li><a href="{{ get_url(path='@/module01/_index.md') }}">Module 01 ↗</a></li>
+        <li><del>Pack 01</del></li>
+        <li><del>Piece of Shit</del></li>
+        <li><del>Identity</del></li>
+        <li><del>Draft.</del></li>
+    </ul>
+</section>
 
 {% endblock content %}

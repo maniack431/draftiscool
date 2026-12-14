@@ -2,22 +2,335 @@
 
 {% block content %}
 
-{% if page.title %}
-<h1>{{ page.title }}</h1>
-{% elif section.title %}
-<h1>{{ section.title }}</h1>
-{% endif %}
+<div class="project-layout">
+    <aside class="project-sidebar">
+        <div class="project-kicker" id="project-kicker">
+            <a class="back-link" href="{{ get_url(path='') }}">← Wanderings</a>
+        </div>
+        {% if page.title %}
+        <h1>{{ page.title }}</h1>
+        {% elif section.title %}
+        <h1>{{ section.title }}</h1>
+        {% endif %}
 
-{% if page.description %}
-<p><em>{{ page.description }}</em></p>
-{% elif section.description %}
-<p><em>{{ section.description }}</em></p>
-{% endif %}
+        {% if page.description %}
+        <p class="project-lead">{{ page.description }}</p>
+        {% elif section.description %}
+        <p class="project-lead">{{ section.description }}</p>
+        {% endif %}
 
-{% if page.content %}
-{{ page.content | safe }}
-{% elif section.content %}
-{{ section.content | safe }}
-{% endif %}
+        <div class="project-hero-slot" id="project-hero-slot" hidden></div>
+        <div class="project-intro-slot" id="project-intro-slot" hidden></div>
+    </aside>
+
+    <article class="project-content {% block article_class %}{% endblock article_class %}" id="project-content">
+    {% if page.content %}
+    {{ page.content | safe }}
+    {% elif section.content %}
+    {{ section.content | safe }}
+    {% endif %}
+    </article>
+</div>
+
+<script>
+(function () {
+    const content = document.getElementById('project-content');
+    const kicker = document.getElementById('project-kicker');
+    const heroSlot = document.getElementById('project-hero-slot');
+    const introSlot = document.getElementById('project-intro-slot');
+    const sidebar = introSlot ? introSlot.closest('.project-sidebar') : null;
+    if (!content || !kicker || !heroSlot || !introSlot || !sidebar) return;
+
+    // 0. Fold leading "Back" heading into sidebar kicker & promote lead to h1 if title is empty
+    const firstEl = content.firstElementChild;
+    if (firstEl && /^H[234]$/.test(firstEl.tagName)) {
+        const backAnchor = firstEl.querySelector('a');
+        if (backAnchor && /^back$/i.test(firstEl.textContent.trim())) {
+            const backLink = document.createElement('a');
+            backLink.className = 'back-link';
+            backLink.href = backAnchor.getAttribute('href');
+            backLink.textContent = '← Back to Project';
+            kicker.innerHTML = '';
+            kicker.appendChild(backLink);
+            firstEl.remove();
+        }
+    }
+
+    if (!sidebar.querySelector('h1')) {
+        const lead = sidebar.querySelector('.project-lead');
+        if (lead) {
+            const h1 = document.createElement('h1');
+            h1.textContent = lead.textContent;
+            lead.replaceWith(h1);
+        }
+    }
+
+    // 1. Extract leading hero image (before any section heading or table)
+    if (sidebar.querySelector('h1')) {
+        for (const el of Array.from(content.children)) {
+            if (/^H[234]$/.test(el.tagName) || el.tagName === 'TABLE') break;
+            const heroImg = el.querySelector('img:not([width="20"])');
+            if (heroImg) {
+                const heroNode = heroImg.closest('a') || heroImg;
+                const parent = heroNode.parentElement;
+                heroSlot.appendChild(heroNode);
+                heroSlot.hidden = false;
+
+                if (parent && parent !== content) {
+                    while (parent.firstChild && (parent.firstChild.tagName === 'BR' || (parent.firstChild.nodeType === 3 && !parent.firstChild.textContent.trim()))) {
+                        parent.removeChild(parent.firstChild);
+                    }
+                    if (!parent.textContent.trim() && !parent.querySelector('img, iframe')) {
+                        parent.remove();
+                    } else if (parent.querySelector('img[width="20"]')) {
+                        parent.classList.add('license-note');
+                        heroSlot.appendChild(parent);
+                    }
+                }
+                break;
+            }
+        }
+    }
+
+    // 2. Extract intro heading + prose or opening summary paragraph
+    const afterHero = Array.from(content.children);
+    const introHeading = afterHero.find((el) => {
+        if (!/^H[234]$/.test(el.tagName)) return false;
+        const text = el.textContent.trim().toLowerCase();
+        return text === 'introduction' || text === 'rebuilding handspun';
+    });
+
+    const moved = [];
+    if (introHeading) {
+        moved.push(introHeading);
+        let next = introHeading.nextElementSibling;
+        while (next && next.tagName === 'P' && !next.querySelector('img, iframe')) {
+            moved.push(next);
+            next = next.nextElementSibling;
+        }
+    } else if (content.firstElementChild && !content.firstElementChild.textContent.trim().match(/^back$/i)) {
+        for (const el of afterHero) {
+            if (el.tagName === 'H3' || el.tagName === 'H4' || el.tagName === 'TABLE') break;
+            if (el.tagName === 'P' && !el.querySelector('img, iframe') && el.textContent.trim().length > 80) {
+                moved.push(el);
+                break;
+            }
+        }
+    }
+
+    if (moved.length > 0) {
+        moved.forEach((node) => introSlot.appendChild(node));
+        introSlot.hidden = false;
+    }
+
+    // 3. Helper: split a <p> containing media + captions into figure cards
+    function extractMediaCards(p) {
+        const cards = [];
+        let currentCard = null;
+
+        function ensureCard() {
+            if (!currentCard) {
+                currentCard = document.createElement('figure');
+                currentCard.className = 'media-card';
+            }
+            return currentCard;
+        }
+
+        function pushCard() {
+            if (currentCard) {
+                const cap = currentCard.querySelector('figcaption');
+                if (cap && !cap.textContent.trim()) cap.remove();
+                cards.push(currentCard);
+                currentCard = null;
+            }
+        }
+
+        Array.from(p.childNodes).forEach((node) => {
+            const isMediaEl =
+                node.nodeType === 1 &&
+                ((node.tagName === 'IMG' && node.getAttribute('width') !== '20') ||
+                    (node.tagName === 'A' && node.querySelector('img:not([width="20"])')));
+
+            if (isMediaEl) {
+                pushCard();
+                const card = ensureCard();
+                card.appendChild(node.cloneNode(true));
+            } else if (node.nodeType === 1 && node.tagName === 'BR') {
+                // skip leading breaks
+            } else if (currentCard) {
+                const text = node.textContent || '';
+                if (node.nodeType === 3 && !text.trim()) return;
+                let cap = currentCard.querySelector('figcaption');
+                if (!cap) {
+                    cap = document.createElement('figcaption');
+                    currentCard.appendChild(cap);
+                }
+                cap.appendChild(node.cloneNode(true));
+            }
+        });
+        pushCard();
+        return cards;
+    }
+
+    function isMediaParagraph(el) {
+        if (!el || el.tagName !== 'P') return false;
+        if (el.classList.contains('license-note')) return false;
+        if (el.querySelector('img[width="100%"]')) return false;
+        return Boolean(el.querySelector('img:not([width="20"])'));
+    }
+
+    const isNoCrop = content.classList.contains('no-crop');
+
+    // 4. Organize consecutive terminal H2 + image sections when not using uncropped vertical flow
+    if (!isNoCrop) {
+        const nodes = Array.from(content.children);
+        let i = 0;
+        while (i < nodes.length) {
+            const curr = nodes[i];
+            const next = nodes[i + 1];
+            if (curr && curr.tagName === 'H2' && isMediaParagraph(next) && extractMediaCards(next).length === 1) {
+                const pairGroup = [];
+                let j = i;
+                while (
+                    j + 1 < nodes.length &&
+                    nodes[j].tagName === 'H2' &&
+                    isMediaParagraph(nodes[j + 1]) &&
+                    extractMediaCards(nodes[j + 1]).length === 1
+                ) {
+                    pairGroup.push([nodes[j], nodes[j + 1]]);
+                    j += 2;
+                }
+                if (pairGroup.length >= 2) {
+                    const grid = document.createElement('div');
+                    grid.className = 'media-grid-2 terminal-grid';
+                    curr.before(grid);
+                    pairGroup.forEach(([h, p]) => {
+                        const card = document.createElement('div');
+                        card.className = 'terminal-card';
+                        card.appendChild(h);
+                        const extracted = extractMediaCards(p);
+                        if (extracted[0]) card.appendChild(extracted[0]);
+                        p.remove();
+                        grid.appendChild(card);
+                    });
+                    i = j;
+                    continue;
+                }
+            }
+            i += 1;
+        }
+    }
+
+    // 5. Organize consecutive media paragraphs or [media <p> + H4 + prose <p>] editorial pairs
+    if (!isNoCrop) {
+        const passNodes = Array.from(content.children);
+        let k = 0;
+        while (k < passNodes.length) {
+            const el = passNodes[k];
+
+            // Case A: single-image <p> followed by H4 + prose <p> (e.g. Shaan sections)
+            if (
+                isMediaParagraph(el) &&
+                extractMediaCards(el).length === 1 &&
+                !extractMediaCards(el)[0].querySelector('figcaption') &&
+                passNodes[k + 1] &&
+                passNodes[k + 1].tagName === 'H4' &&
+                passNodes[k + 2] &&
+                passNodes[k + 2].tagName === 'P' &&
+                !isMediaParagraph(passNodes[k + 2])
+            ) {
+                const pair = document.createElement('div');
+                pair.className = 'editorial-pair';
+                const mediaCol = document.createElement('div');
+                mediaCol.className = 'editorial-media';
+                const copyCol = document.createElement('div');
+                copyCol.className = 'editorial-copy';
+
+                el.before(pair);
+                const card = extractMediaCards(el)[0];
+                mediaCol.appendChild(card);
+                el.remove();
+
+                copyCol.appendChild(passNodes[k + 1]);
+                let m = k + 2;
+                while (m < passNodes.length && passNodes[m].tagName === 'P' && !isMediaParagraph(passNodes[m])) {
+                    copyCol.appendChild(passNodes[m]);
+                    m += 1;
+                }
+                pair.appendChild(mediaCol);
+                pair.appendChild(copyCol);
+                k = m;
+                continue;
+            }
+
+            // Case B: run of media paragraphs or multi-image <p>
+            if (isMediaParagraph(el)) {
+                const run = [];
+                let r = k;
+                while (r < passNodes.length && isMediaParagraph(passNodes[r])) {
+                    run.push(passNodes[r]);
+                    r += 1;
+                }
+                const allCards = run.flatMap(extractMediaCards);
+                if (allCards.length >= 2) {
+                    const grid = document.createElement('div');
+                    grid.className = 'media-grid-2';
+                    run[0].before(grid);
+                    allCards.forEach((c) => grid.appendChild(c));
+                    run.forEach((p) => p.remove());
+                    k = r;
+                    continue;
+                }
+            }
+
+            k += 1;
+        }
+    }
+
+    // 6. Pair H2/H3 sections with their prose/lists/embeds into 2-column .section-row blocks
+    const finalNodes = Array.from(content.children);
+    let s = 0;
+    while (s < finalNodes.length) {
+        const heading = finalNodes[s];
+        if (heading.tagName === 'H2' || heading.tagName === 'H3') {
+            const bodyNodes = [];
+            let hasSubheading = false;
+            let t = s + 1;
+            while (t < finalNodes.length) {
+                const sib = finalNodes[t];
+                if (sib.tagName === 'H2' || sib.tagName === 'H3') break;
+                if (sib.tagName === 'H4' || sib.tagName === 'H5') {
+                    hasSubheading = true;
+                    break;
+                }
+                const isWideGallery =
+                    sib.classList.contains('media-grid-2') ||
+                    sib.tagName === 'TABLE';
+                if (isWideGallery) break;
+                bodyNodes.push(sib);
+                t += 1;
+            }
+
+            if (!hasSubheading && bodyNodes.length > 0) {
+                const row = document.createElement('section');
+                row.className = 'section-row';
+                const titleCol = document.createElement('div');
+                titleCol.className = 'section-title-col';
+                const bodyCol = document.createElement('div');
+                bodyCol.className = 'section-body';
+
+                heading.before(row);
+                titleCol.appendChild(heading);
+                bodyNodes.forEach((n) => bodyCol.appendChild(n));
+                row.appendChild(titleCol);
+                row.appendChild(bodyCol);
+                s = t;
+                continue;
+            }
+        }
+        s += 1;
+    }
+})();
+</script>
 
 {% endblock content %}

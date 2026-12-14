@@ -19,23 +19,25 @@ How do we bridge the gap between static utility and dynamic imagination? Our jou
 
 We realized that furniture doesn't have to be a finished product delivered to a room—it can be a starting point. Somewhere along the line, the breakthrough happened: we shifted our focus from the final object to the act of assembly itself. For a child aged 5–7, the process of putting things together, testing boundaries, and having creative autonomy over their own space is the ultimate form of play.
 
-<br>
-<a href="/img/playstruct/struct_1.jpg"><img width="100%" src="/img/playstruct/struct_1.jpg" alt="Material Strategy" /></a><br>
+<a href="/img/playstruct/struct_1.jpg"><img width="100%" src="/img/playstruct/struct_1.jpg" alt="Material Strategy" /></a>
+
 <a href="/img/playstruct/struct_2.jpg"><img width="800" src="/img/playstruct/struct_2.jpg" alt="Material Strategy" /></a>
+
+### Assembly
+
+Assembly is the main event. These four foundational configurations show just how easily the modular components click, lock, and stack together. By following simple, color-coded visual paths, kids can independently tear down and rebuild their furniture to match the day's adventure.
 <!-- <a href="/img/playstruct/struct_3.jpg"><img width="800" src="/img/playstruct/struct_3.jpg" alt="Material Strategy" /></a> -->
 {{ gallery(dir="/img/playstruct/grid/", images=["play_3.jpg", "play_4.jpg", "play_5.jpg"]) }}
 
-
-Assembly is the main event. These four foundational configurations show just how easily the modular components click, lock, and stack together. By following simple, color-coded visual paths, kids can independently tear down and rebuild their furniture to match the day's adventure.
-
 <a href="/img/playstruct/struct_5.jpg"><img width="800" src="/img/playstruct/struct_5.jpg" alt="Material Strategy" /></a><br>
+Images of various configurations achieved through the system, assembled following the same assembly logics mentioned above. 
+
 <a href="/img/playstruct/struct_4.jpg"><img width="800" src="/img/playstruct/struct_4.jpg" alt="Material Strategy" /></a>
 
 {{ gallery(dir="/img/playstruct/grid/", images=["play_1.jpg", "play_2.jpg", "play_9.jpg", "play_11.jpg", "play_16.jpg", "play_18.jpg"]) }}
 
-Images of various configurations achieved through the system, assembled following the same assembly logics mentioned above. 
 
-### Assembly
+### Assembly Video
 
 Press play to see the modular mechanics up close. This short clip demonstrates the intuitive flow of the joint system, showing how components lock together to form stable, configurations.
 
@@ -44,7 +46,6 @@ Press play to see the modular mechanics up close. This short clip demonstrates t
 
 ### Collaborators 
 PlayStruct Junior was brought to life through a collaborative partnership between Sahib Singh, Pranav Jain and Anushree. Combining our backgrounds in physical prototyping, spatial systems, and creative interaction, we worked iteratively to transform a raw concept into a living, tactile furniture ecosystem for the next generation of builders.
-
 
 
 

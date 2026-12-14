@@ -2,20 +2,31 @@
 
 {% block content %}
 
-<div class="section-intro">
-    <h1>Wanderings</h1>
-    <span class="section-tagline">Selected Works</span>
-</div>
+<section class="section-intro">
+    <div class="intro-main">
+        <h1>Wanderings</h1>
+    </div>
+    <div class="intro-meta">
+        <span class="section-tagline">Selected Works</span>
+        <span class="section-count">[06]</span>
+    </div>
+</section>
 
-<div class="project-grid">
+<section class="project-grid" aria-label="Selected projects">
 
     <a class="project-card" href="{{ get_url(path='@/w26/_index.md') }}">
         <div class="card-media">
             <img src="/img/w26/jpg/we26.jpg" alt="Exhibition Design for W26">
         </div>
         <div class="card-info">
-            <span class="project-title">WE26: Exhibition Design</span>
-            <span class="project-meta-date">11-26</span>
+            <div class="card-title-row">
+                <span class="project-index">01</span>
+                <span class="project-title">WE26: Exhibition Design</span>
+            </div>
+            <div class="card-meta">
+                <span class="project-meta-date">11-26</span>
+                <span class="project-arrow" aria-hidden="true">↗</span>
+            </div>
         </div>
     </a>
 
@@ -24,8 +35,14 @@
             <img src="/img/thumbnail/shaan.jpg" alt="Identity for KVIC's Shaan">
         </div>
         <div class="card-info">
-            <span class="project-title">Identity for KVIC's Shaan</span>
-            <span class="project-meta-date">11-26</span>
+            <div class="card-title-row">
+                <span class="project-index">02</span>
+                <span class="project-title">Identity for KVIC's Shaan</span>
+            </div>
+            <div class="card-meta">
+                <span class="project-meta-date">11-26</span>
+                <span class="project-arrow" aria-hidden="true">↗</span>
+            </div>
         </div>
     </a>
 
@@ -34,8 +51,14 @@
             <img src="/img/joint/pilot2.jpg" alt="Joint">
         </div>
         <div class="card-info">
-            <span class="project-title">Joint</span>
-            <span class="project-meta-date">05-26</span>
+            <div class="card-title-row">
+                <span class="project-index">03</span>
+                <span class="project-title">Joint</span>
+            </div>
+            <div class="card-meta">
+                <span class="project-meta-date">05-26</span>
+                <span class="project-arrow" aria-hidden="true">↗</span>
+            </div>
         </div>
     </a>
 
@@ -44,8 +67,14 @@
             <img src="/img/thumbnail/humaneenough.gif" alt="Humane Enough">
         </div>
         <div class="card-info">
-            <span class="project-title">Humane Enough</span>
-            <span class="project-meta-date">05-25</span>
+            <div class="card-title-row">
+                <span class="project-index">04</span>
+                <span class="project-title">Humane Enough</span>
+            </div>
+            <div class="card-meta">
+                <span class="project-meta-date">05-25</span>
+                <span class="project-arrow" aria-hidden="true">↗</span>
+            </div>
         </div>
     </a>
 
@@ -54,8 +83,14 @@
             <img src="/img/thumbnail/agricraft.jpg" alt="Playstruct Jr.">
         </div>
         <div class="card-info">
-            <span class="project-title">Playstruct Jr.</span>
-            <span class="project-meta-date">03-26</span>
+            <div class="card-title-row">
+                <span class="project-index">05</span>
+                <span class="project-title">Playstruct Jr.</span>
+            </div>
+            <div class="card-meta">
+                <span class="project-meta-date">03-26</span>
+                <span class="project-arrow" aria-hidden="true">↗</span>
+            </div>
         </div>
     </a>
 
@@ -64,46 +99,55 @@
             <img src="/img/thumbnail/module01.jpg" alt="Module 01">
         </div>
         <div class="card-info">
-            <span class="project-title">Module 01</span>
-            <span class="project-meta-date">12-25</span>
+            <div class="card-title-row">
+                <span class="project-index">06</span>
+                <span class="project-title">Module 01</span>
+            </div>
+            <div class="card-meta">
+                <span class="project-meta-date">12-25</span>
+                <span class="project-arrow" aria-hidden="true">↗</span>
+            </div>
         </div>
     </a>
-</div>
+</section>
 
-<div class="ledger-section">
-    <div class="ledger-header">In Progress / Archive</div>
+<section class="ledger-section" aria-label="In progress and archive">
+    <div class="ledger-header-row">
+        <div class="ledger-header">In Progress / Archive</div>
+        <div class="ledger-count">[06]</div>
+    </div>
     <table class="ledger-table">
         <tr>
             <td class="ledger-date">01-26</td>
             <td class="ledger-title">Piece Of The World</td>
-            <td class="ledger-status">In progress</td>
+            <td class="ledger-status"><span class="status-pill">In progress</span></td>
         </tr>
         <tr>
             <td class="ledger-date">01-26</td>
             <td class="ledger-title">Identity</td>
-            <td class="ledger-status">In progress</td>
+            <td class="ledger-status"><span class="status-pill">In progress</span></td>
         </tr>
         <tr>
             <td class="ledger-date">01-26</td>
             <td class="ledger-title">Pack 01</td>
-            <td class="ledger-status">In progress</td>
+            <td class="ledger-status"><span class="status-pill">In progress</span></td>
         </tr>
         <tr>
             <td class="ledger-date">01-26</td>
             <td class="ledger-title">Controlled Serendipity</td>
-            <td class="ledger-status">In progress</td>
+            <td class="ledger-status"><span class="status-pill">In progress</span></td>
         </tr>
         <tr>
             <td class="ledger-date">01-26</td>
             <td class="ledger-title">Brand Subversion</td>
-            <td class="ledger-status">In progress</td>
+            <td class="ledger-status"><span class="status-pill">In progress</span></td>
         </tr>
         <tr>
             <td class="ledger-date">01-26</td>
             <td class="ledger-title">Annie's First Piano Lesson</td>
-            <td class="ledger-status">In progress</td>
+            <td class="ledger-status"><span class="status-pill">In progress</span></td>
         </tr>
     </table>
-</div>
+</section>
 
 {% endblock content %}

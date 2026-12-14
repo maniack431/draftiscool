@@ -1,6 +1,6 @@
 +++
 title = ""
-description = "Additional Information about W26"
+description = ""
 template = "project-light.html"
 +++
 
@@ -8,7 +8,6 @@ template = "project-light.html"
 #### [Back](/w26/)
 
 ### What Is Winter Exhibition 2026?
-
 
 The Winter Exhibition transforms the entire campus into an open, pan-campus showcase, creating a space to claim a foothold in the design world, absorb outside perspectives, and take the pulse of contemporary design practice. Every studio puts its work on display across the grounds, bridging active, participatory installations and passive viewing environments so that each mode of inquiry can flourish and communicate the life of the studios to a wider audience.
 

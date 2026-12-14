@@ -2,31 +2,42 @@
 
 {% block content %}
 
-<h1>About</h1>
+<header class="project-header">
+    <div class="project-kicker">
+        <a class="back-link" href="{{ get_url(path='') }}">← Wanderings</a>
+    </div>
+    <h1>About</h1>
+    <p class="project-lead">Sahib Singh &mdash; Inter/Antidisciplinary Design</p>
+</header>
 
-<p style="font-size: 1.1em; line-height: 1.55; color: #111111;">
-    Sahib Singh is an inter/antidisciplinary designer exploring structure, systems, and storytelling through objects, visuals, and spatial interactions. The work focuses on making ideas tangible in a way that feels intuitive, modular, and considered.
-</p>
+<section class="about-grid">
+    <div class="about-bio">
+        <p>
+            Sahib Singh is an inter/antidisciplinary designer exploring structure, systems, and storytelling through objects, visuals, and spatial interactions. The work focuses on making ideas tangible in a way that feels intuitive, modular, and considered.
+        </p>
+    </div>
 
-<hr>
-
-<table style="width: 100%; border-collapse: collapse; margin-top: 1.5rem; font-size: 0.95rem;">
-    <tr>
-        <td style="width: 120px; color: #777777; padding: 8px 0;">Email</td>
-        <td style="padding: 8px 0;"><a href="mailto:sahib.s1923@gmail.com">sahib.s1923@gmail.com</a></td>
-    </tr>
-    <tr>
-        <td style="color: #777777; padding: 8px 0;">Instagram</td>
-        <td style="padding: 8px 0;"><a href="https://instagram.com/ghaint_sahib" target="_blank" rel="noopener">@ghaint_sahib</a></td>
-    </tr>
-    <tr>
-        <td style="color: #777777; padding: 8px 0;">GitHub</td>
-        <td style="padding: 8px 0;"><a href="https://github.com/maniack431" target="_blank" rel="noopener">github.com/maniack431</a></td>
-    </tr>
-    <tr>
-        <td style="color: #777777; padding: 8px 0;">Repository</td>
-        <td style="padding: 8px 0;"><a href="https://docs.google.com/spreadsheets/d/1UzEVq241YTO7lEOQzpYqo9u6tBIK96_SuvvjLsdPJi4/edit?usp=sharing" target="_blank" rel="noopener">Click ↗</a></td>
-    </tr>
-</table>
+    <div class="about-details">
+        <div class="about-label">Contact &amp; Index</div>
+        <table class="about-table">
+            <tr>
+                <td class="about-key">Email</td>
+                <td class="about-val"><a href="mailto:sahib.s1923@gmail.com">sahib.s1923@gmail.com</a></td>
+            </tr>
+            <tr>
+                <td class="about-key">Instagram</td>
+                <td class="about-val"><a href="https://instagram.com/ghaint_sahib" target="_blank" rel="noopener">@ghaint_sahib ↗</a></td>
+            </tr>
+            <tr>
+                <td class="about-key">GitHub</td>
+                <td class="about-val"><a href="https://github.com/maniack431" target="_blank" rel="noopener">github.com/maniack431 ↗</a></td>
+            </tr>
+            <tr>
+                <td class="about-key">Repository</td>
+                <td class="about-val"><a href="https://docs.google.com/spreadsheets/d/1UzEVq241YTO7lEOQzpYqo9u6tBIK96_SuvvjLsdPJi4/edit?usp=sharing" target="_blank" rel="noopener">Open Spreadsheet ↗</a></td>
+            </tr>
+        </table>
+    </div>
+</section>
 
 {% endblock content %}

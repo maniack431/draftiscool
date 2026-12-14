@@ -2,10 +2,14 @@
 {% block topbar %}{% endblock topbar %}
 {% block content %}
 
-<h1>404 — Page not found</h1>
+<header class="project-header">
+    <div class="project-kicker">
+        <a class="back-link" href="/">← Home</a>
+    </div>
+    <h1>404 &mdash; Page not found</h1>
+    <p class="project-lead">The requested path does not exist.</p>
+</header>
 
-<p>The requested path does not exist.</p>
-
-<p><a href="/">Go back home</a></p>
+<p><a class="button-link" href="/">Go back home ↗</a></p>
 
 {% endblock content %}
