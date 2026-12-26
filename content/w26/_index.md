@@ -41,7 +41,7 @@ The Faculty of Design’s Winter Exhibition is a large-scale showcase for roughl
 </tr>
 </table>
 
---> For More Information and Images [Click here](/w26/exhibition)
+For More Information and Images [Click here](/w26/exhibition)
 
 ### Role & Collaborators
 

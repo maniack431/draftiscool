@@ -5,7 +5,13 @@
 <div class="project-single">
 <header class="project-header" id="project-header">
     <div class="project-kicker" id="project-kicker">
-        <a class="back-link" href="{{ get_url(path='') }}">← Wanderings</a>
+        {% if section.extra.back_url %}
+        <a class="back-link" href="{{ section.extra.back_url }}">{{ section.extra.back_label | default(value='Index') }}</a>
+        {% elif page.extra.back_url %}
+        <a class="back-link" href="{{ page.extra.back_url }}">{{ page.extra.back_label | default(value='Index') }}</a>
+        {% else %}
+        <a class="back-link" href="{{ get_url(path='@/wanderings/_index.md') }}">Wanderings</a>
+        {% endif %}
     </div>
     {% if page.title %}
     <h1>{{ page.title }}</h1>
@@ -44,7 +50,7 @@
             const backLink = document.createElement('a');
             backLink.className = 'back-link';
             backLink.href = backAnchor.getAttribute('href');
-            backLink.textContent = '← Back to Project';
+            backLink.textContent = 'Back to Project';
             kicker.innerHTML = '';
             kicker.appendChild(backLink);
             firstEl.remove();

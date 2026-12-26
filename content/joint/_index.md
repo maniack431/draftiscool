@@ -56,14 +56,14 @@ Moving away from restrictive, predefined flat-pack structures, this system estab
 
 
 ### Downloads
-Download the files to fabricate, adapt, and build with the system. There are two scale which this junction can be used for, so download accordingly<br>
+Download the files to fabricate, adapt, and build with the system. There are two scale which this junction can be used for, so download accordingly.<br>
 
-   --> <a href="/drawings/Scale - Furniture.dxf" download>Furniture </a><br>
-   --> <a href="/drawings/Scale - Lamp.dxf" download>Lamp </a>
+&#8594; <a href="/drawings/Scale - Furniture.dxf" download>Furniture </a><br>
+&#8594; <a href="/drawings/Scale - Lamp.dxf" download>Lamp </a>
 
 ### Conclusion
 The objects presented in this study are not final products intended for mass replication. They are simply demonstrations of the system's capabilities across different scales and materials. The junction holds no inherent value in isolation; its capacity expands with use, becoming only as functional, useful, and meaningful as the person engaging with it.<br>
 
---> Prototype Images [Click here](/joint/prototypes) <br>
---> Assembly Instructions [Click here](/joint/assembly) <br>
---> Process document <a href="https://docs.google.com/presentation/d/1fIn2FZnYRPcQcNF-VKzoyQQptgfdqd_9q-0a84T0Www/edit?usp=sharing">Click here </a> <br>
+&#8594; Prototype Images [Click here](/joint/prototypes) <br>
+&#8594; Process document <a href="https://docs.google.com/presentation/d/1fIn2FZnYRPcQcNF-VKzoyQQptgfdqd_9q-0a84T0Www/edit?usp=sharing">Click here </a> <br>
+<!-- &#8594; Assembly Instructions [Click here](/joint/assembly) <br> -->
