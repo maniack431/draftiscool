@@ -1,6 +1,6 @@
 +++
 title = "Module 01"
-description = "An Exploration in Outdoor Furniture"
+description = "An Exploration in Outdoor Furniture · 2025"
 template = "project-light.html"
 +++
 
@@ -10,7 +10,7 @@ template = "project-light.html"
 
 Module 01 is a modular public seating system designed for scalability, industrial repeatability, and structural durability. Utilizing recycled multi-layer plastics (MLP), the system functions as standalone seating or aggregates into extensive, site-specific configurations.
 
-Rather than optimizing for material reduction, the design prioritizes material addition—utilizing a high-volume, low-value waste stream for heavy-duty architectural applications. Its fabrication parameters are derived from commercially circulating recycled-plastic sheet stocks, aligning the design with existing industrial recycling streams rather than theoretical frameworks.
+Rather than optimizing for material reduction, the design prioritizes material addition; utilizing a high-volume, low-value waste stream for heavy-duty architectural applications. Its fabrication parameters are derived from commercially circulating recycled-plastic sheet stocks, aligning the design with existing industrial recycling streams rather than theoretical frameworks.
 
 <table>
 <tr>

@@ -22,7 +22,7 @@
             <a href="{{ get_url(path='') }}">openindex<span class="nav-heart">&lt;3</span></a>
         </div>
         <div class="nav-links">
-            <a class="nav-primary" href="{{ get_url(path='@/wanderings/_index.md') }}">Wanderings</a>
+            <a class="nav-primary" href="{{ get_url(path='@/_index.md') }}">Index</a>
             <a class="nav-primary" href="{{ get_url(path='@/about/_index.md') }}">About</a>
         </div>
     </nav>
@@ -46,6 +46,25 @@
 {% endblock footer %}
 
 </div>
+<button class="back-to-top" id="back-to-top" type="button" aria-label="Back to top" title="Back to top">
+    <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M8 13V3M4 7l4-4 4 4" />
+    </svg>
+</button>
+<script>
+(function () {
+    const btn = document.getElementById('back-to-top');
+    if (!btn) return;
+    function toggle() {
+        btn.classList.toggle('is-visible', window.scrollY > 360);
+    }
+    btn.addEventListener('click', () => {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+    window.addEventListener('scroll', toggle, { passive: true });
+    toggle();
+})();
+</script>
 <script src="{{ get_url(path='js/lightbox.js') }}" defer></script>
 </body>
 

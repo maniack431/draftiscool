@@ -1,4 +1,4 @@
 +++
-title = "Wanderings"
+title = "Index"
 template = "wanderings.html"
 +++

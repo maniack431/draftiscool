@@ -1,6 +1,6 @@
 +++
 title = "Humane Enough?"
-description = "> Algorithmic Control and Autophobia"
+description = "> Algorithmic Control and Autophobia · 2025"
 template = "project-dark.html"
 +++
 

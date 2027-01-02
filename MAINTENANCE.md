@@ -68,7 +68,7 @@ This site (`openindex.in`) is built using **Zola** (`0.21.0`) with custom templa
 - `templates/wanderings.html`: `/wanderings/` page (via `content/wanderings/_index.md`) rendering the 3-column `.project-grid` (`01`–`06`) and `.ledger-section` (`In Progress / Archive` table).
 - `templates/project-light.html`: Standard single-column centered template used for projects and essays; supports `extra.back_url` / `extra.back_label`, folds leading `#### [Back](...)` links into `.project-kicker`, and pairs consecutive media paragraphs into `.media-grid-2`.
 - `templates/project-dark.html`: Extends `project-light.html` with `theme-dark` and `no-crop` (used by `content/humane_enough/_index.md`).
-- `templates/about.html`: 2-column editorial bio (`Interdisciplinary Design`) and contact index table, linking back to `Index`.
+- `templates/about.html`: 2-column editorial bio (`Antidisciplinary Design`) and contact index table, linking back to `Index`.
 - `templates/404.html`: Minimal error page with a direct link back home.
 - `templates/shortcodes/gallery.html`: 3-column responsive table grid shortcode.
 - `content/plural/_index.md`: Research paper **Postmodern Plurality** (`/plural/`), listed under **Feb 2025** on the homepage **Index** and using `back_url = "/"` / `back_label = "Index"`.

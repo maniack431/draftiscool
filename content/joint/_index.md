@@ -1,11 +1,11 @@
 +++
 title = "Joint"
-description = "An Open Ecosystem for Micro-Architecture"
+description = "An Open Ecosystem for Micro-Architecture · 2026"
 template = "project-light.html"
 +++
 
 <a href="/img/joint/pilot2.jpg"><img width="800" src="/img/joint/pilot2.jpg" alt="Joint Pilot Assembly" /></a> <br> 
-<a href="https://draft.is-cool.dev/joint">Joint</a> © 2026 by <a href="https://draft.is-cool.dev/about">Sahib Singh</a> is licensed under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a><a href="https://mirrors.creativecommons.org/presskit/icons/cc.svg" target="_blank"><img width="20" src="https://mirrors.creativecommons.org/presskit/icons/cc.svg" alt="CC"></a><a href="https://mirrors.creativecommons.org/presskit/icons/by.svg" target="_blank"><img width="20" src="https://mirrors.creativecommons.org/presskit/icons/by.svg" alt="BY"></a><a href="https://mirrors.creativecommons.org/presskit/icons/nc.svg" target="_blank"><img width="20" src="https://mirrors.creativecommons.org/presskit/icons/nc.svg" alt="NC"></a><a href="https://mirrors.creativecommons.org/presskit/icons/sa.svg" target="_blank"><img width="20" src="https://mirrors.creativecommons.org/presskit/icons/sa.svg" alt="SA"></a>
+<a href="https://openindex.in/joint">Joint</a> © 2026 by <a href="https://openindex.in/about">Sahib Singh</a> is licensed under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a><a href="https://mirrors.creativecommons.org/presskit/icons/cc.svg" target="_blank"><img width="20" src="https://mirrors.creativecommons.org/presskit/icons/cc.svg" alt="CC"></a><a href="https://mirrors.creativecommons.org/presskit/icons/by.svg" target="_blank"><img width="20" src="https://mirrors.creativecommons.org/presskit/icons/by.svg" alt="BY"></a><a href="https://mirrors.creativecommons.org/presskit/icons/nc.svg" target="_blank"><img width="20" src="https://mirrors.creativecommons.org/presskit/icons/nc.svg" alt="NC"></a><a href="https://mirrors.creativecommons.org/presskit/icons/sa.svg" target="_blank"><img width="20" src="https://mirrors.creativecommons.org/presskit/icons/sa.svg" alt="SA"></a>
 
 
 
@@ -55,8 +55,29 @@ Joint is a three-axis connector designed to democratize structural assembly. Eng
 Moving away from restrictive, predefined flat-pack structures, this system establishes an open condition through which multiple outcomes can emerge. From rigid shelving frameworks and robust plywood tables to raw, brutalist lighting fixtures, the junction does not dictate what is to be made. It simply facilitates the making, offering an adaptable, hackable ecosystem where a single standardized element can solve a vast array of spatial and functional needs.
 
 
+### Prototypes
+
+<div class="media-grid-3">
+  <figure class="media-card">
+    <a href="/img/joint/prototypes/pro_129.jpg"><img src="/img/joint/prototypes/pro_129.jpg" alt="Multi-axis dowel test"></a>
+    <figcaption>Notched multi-axis slots collided at the center — stripped back to three orthogonal plates.</figcaption>
+  </figure>
+  
+  <figure class="media-card">
+    <a href="/img/joint/prototypes/pro_135.jpg"><img src="/img/joint/prototypes/pro_135.jpg" alt="Pipe-axis offset test"></a>
+    <figcaption>Crossing pipes left little room for flush panel seating — moved bores to non-colliding planes.</figcaption>
+  </figure>
+  
+  <figure class="media-card">
+    <a href="/img/joint/prototypes/pro_145.jpg"><img src="/img/joint/prototypes/pro_145.jpg" alt="Orthogonal MDF study"></a>
+    <figcaption>Single bore only gripped one rod size — added dual pipe bores and screw holes in metal.</figcaption>
+  </figure>
+</div>
+
+[There are a lot. Click for more.](/joint/prototypes)
+
 ### Downloads
-Download the files to fabricate, adapt, and build with the system. There are two scale which this junction can be used for, so download accordingly.<br>
+Files come in two scales. Download, fabricate and adapt.<br>
 
 &#8594; <a href="/drawings/Scale - Furniture.dxf" download>Furniture </a><br>
 &#8594; <a href="/drawings/Scale - Lamp.dxf" download>Lamp </a>
@@ -67,3 +88,6 @@ The objects presented in this study are not final products intended for mass rep
 &#8594; Prototype Images [Click here](/joint/prototypes) <br>
 &#8594; Process document <a href="https://docs.google.com/presentation/d/1fIn2FZnYRPcQcNF-VKzoyQQptgfdqd_9q-0a84T0Www/edit?usp=sharing">Click here </a> <br>
 <!-- &#8594; Assembly Instructions [Click here](/joint/assembly) <br> -->
+
+<!-- ### Recognition
+CEPT Excellence Award, Spring 2026. -->

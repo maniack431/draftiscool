@@ -3,41 +3,117 @@
 {% block content %}
 
 <section class="feed-intro">
-    <h1>Index</h1>
-    <p>A running log of things made, written, and figured out.</p>
+    <!-- <h1>Index</h1> -->
+    <p>A public index of objects, systems and spaces I've designed, plus things I've written and figured out.</p>
+    <button class="feed-expand-all" id="feed-expand-all" type="button" aria-expanded="false">Expand all</button>
 </section>
 
 <section class="editorial-feed" aria-label="Chronological index">
     <div class="feed-year-group">
+        <!-- <div class="feed-year">2027</div>
+        <ul class="feed-list">
+            
+            <li class="feed-item">
+                <details class="feed-dropdown">
+                    <summary class="feed-row">
+                        <span class="feed-month">Nov</span>
+                        <span class="feed-title">WE26: Exhibition Design</span>
+                        <span class="feed-desc">Exhibition design for CEPT Winter Exhibition 2026.</span>
+                        <span class="feed-toggle" aria-hidden="true"></span>
+                    </summary>
+                    <div class="feed-panel">
+                        <a class="feed-thumb" href="{{ get_url(path='@/w26/_index.md') }}">
+                            <img src="/img/w26/jpg/we26.jpg" alt="WE26: Exhibition Design" loading="lazy">
+                        </a>
+                        <div class="feed-panel-body">
+                            <p>The Faculty of Design's Winter Exhibition showcase for roughly 400 students across bachelor's and master's programmes during CEPT University's open-campus event. Set across a dual-entry, two-storey, three-bay building with a screening room, black box space, and the closing Interior Design exhibits.</p>
+                            <a class="feed-open-link" href="{{ get_url(path='@/w26/_index.md') }}">Open project &#8594;</a>
+                        </div>
+                    </div>
+                </details>
+            </li>
+        </ul> -->
+
+
         <div class="feed-year">2026</div>
         <ul class="feed-list">
+
             <li class="feed-item">
-                <a class="feed-row" href="{{ get_url(path='@/w26/_index.md') }}">
-                    <span class="feed-month">Nov</span>
-                    <span class="feed-title">WE26: Exhibition Design</span>
-                    <span class="feed-desc">Exhibition design for CEPT Winter Exhibition 2026.</span>
-                </a>
+                <details class="feed-dropdown" open>
+                    <summary class="feed-row">
+                        <span class="feed-month">Nov</span>
+                        <span class="feed-title">WE26: Exhibition Design</span>
+                        <span class="feed-desc">Exhibition design for CEPT Winter Exhibition 2026.</span>
+                        <span class="feed-toggle" aria-hidden="true"></span>
+                    </summary>
+                    <div class="feed-panel">
+                        <a class="feed-thumb" href="{{ get_url(path='@/w26/_index.md') }}">
+                            <img src="/img/w26/jpg/we26.jpg" alt="WE26: Exhibition Design">
+                        </a>
+                        <div class="feed-panel-body">
+                            <p>A showcase by the Faculty of Design for about 400 bachelor's and master's students during CEPT's open campus. Set in a two-storey, three-bay building with two entrances, a screening room, a black box and a closing Interior Design section.</p>
+                            <a class="feed-open-link" href="{{ get_url(path='@/w26/_index.md') }}">Open project &#8594;</a>
+                        </div>
+                    </div>
+                </details>
+            </li>
+
+            <li class="feed-item">
+                <details class="feed-dropdown">
+                    <summary class="feed-row">
+                        <span class="feed-month">Nov</span>
+                        <span class="feed-title">Identity for KVIC's Shaan</span>
+                        <span class="feed-desc">Brand identity for Shaan, an autonomous sub-brand of KVIC.</span>
+                        <span class="feed-toggle" aria-hidden="true"></span>
+                    </summary>
+                    <div class="feed-panel">
+                        <a class="feed-thumb" href="{{ get_url(path='@/shaan/_index.md') }}">
+                            <img src="/img/thumbnail/shaan.jpg" alt="Identity for KVIC's Shaan" loading="lazy">
+                        </a>
+                        <div class="feed-panel-body">
+                            <p>A concept brand identity for Shaan, a KVIC sub-brand of everyday Khadi clothing aimed at making handspun fabric feel current. Trades rustic, earthy conventions for structured typography, high-contrast colour, and minimal layouts across tags and digital touchpoints.</p>
+                            <a class="feed-open-link" href="{{ get_url(path='@/shaan/_index.md') }}">Open project &#8594;</a>
+                        </div>
+                    </div>
+                </details>
             </li>
             <li class="feed-item">
-                <a class="feed-row" href="{{ get_url(path='@/shaan/_index.md') }}">
-                    <span class="feed-month">Nov</span>
-                    <span class="feed-title">Identity for KVIC's Shaan</span>
-                    <span class="feed-desc">Brand identity for Shaan, an autonomous sub-brand of KVIC.</span>
-                </a>
+                <details class="feed-dropdown">
+                    <summary class="feed-row">
+                        <span class="feed-month">May</span>
+                        <span class="feed-title">Joint</span>
+                        <span class="feed-desc">An open ecosystem for micro-architecture.</span>
+                        <span class="feed-toggle" aria-hidden="true"></span>
+                    </summary>
+                    <div class="feed-panel">
+                        <a class="feed-thumb" href="{{ get_url(path='@/joint/_index.md') }}">
+                            <img src="/img/joint/pilot2.jpg" alt="Joint" loading="lazy">
+                        </a>
+                        <div class="feed-panel-body">
+                            <p>A three-axis connector designed to receive both linear and planar members like timber, plywood, or pipe. Rather than prescribing a fixed flat-pack object, it offers an open, hackable hardware system for shelving, furniture, and lighting.</p>
+                            <a class="feed-open-link" href="{{ get_url(path='@/joint/_index.md') }}">Open project &#8594;</a>
+                        </div>
+                    </div>
+                </details>
             </li>
             <li class="feed-item">
-                <a class="feed-row" href="{{ get_url(path='@/joint/_index.md') }}">
-                    <span class="feed-month">May</span>
-                    <span class="feed-title">Joint</span>
-                    <span class="feed-desc">An open ecosystem for micro-architecture.</span>
-                </a>
-            </li>
-            <li class="feed-item">
-                <a class="feed-row" href="{{ get_url(path='@/playstruct/_index.md') }}">
-                    <span class="feed-month">Mar</span>
-                    <span class="feed-title">Playstruct Jr.</span>
-                    <span class="feed-desc">A playful act of building, discovery, and interaction.</span>
-                </a>
+                <details class="feed-dropdown">
+                    <summary class="feed-row">
+                        <span class="feed-month">Mar</span>
+                        <span class="feed-title">PlayStruct Jr.</span>
+                        <span class="feed-desc">A playful act of building, discovery, and interaction.</span>
+                        <span class="feed-toggle" aria-hidden="true"></span>
+                    </summary>
+                    <div class="feed-panel">
+                        <a class="feed-thumb" href="{{ get_url(path='@/playstruct/_index.md') }}">
+                            <img src="/img/thumbnail/agricraft.jpg" alt="Playstruct Jr." loading="lazy">
+                        </a>
+                        <div class="feed-panel-body">
+                            <p>A modular, construction-based furniture system for children aged 5–7. Turns furniture assembly from a passive chore into an act of building, discovery, and play.</p>
+                            <a class="feed-open-link" href="{{ get_url(path='@/playstruct/_index.md') }}">Open project &#8594;</a>
+                        </div>
+                    </div>
+                </details>
             </li>
         </ul>
     </div>
@@ -46,28 +122,86 @@
         <div class="feed-year">2025</div>
         <ul class="feed-list">
             <li class="feed-item">
-                <a class="feed-row" href="{{ get_url(path='@/module01/_index.md') }}">
-                    <span class="feed-month">Dec</span>
-                    <span class="feed-title">Module 01</span>
-                    <span class="feed-desc">An exploration in outdoor furniture.</span>
-                </a>
+                <details class="feed-dropdown">
+                    <summary class="feed-row">
+                        <span class="feed-month">Dec</span>
+                        <span class="feed-title">Module 01</span>
+                        <span class="feed-desc">An exploration in outdoor furniture.</span>
+                        <span class="feed-toggle" aria-hidden="true"></span>
+                    </summary>
+                    <div class="feed-panel">
+                        <a class="feed-thumb" href="{{ get_url(path='@/module01/_index.md') }}">
+                            <img src="/img/thumbnail/module01.jpg" alt="Module 01" loading="lazy">
+                        </a>
+                        <div class="feed-panel-body">
+                            <p>A modular public seating system made from recycled multi-layer plastics (MLP) for durability and repeatability. Works as standalone seating or aggregates into site-specific configurations using existing industrial sheet stocks.</p>
+                            <a class="feed-open-link" href="{{ get_url(path='@/module01/_index.md') }}">Open project &#8594;</a>
+                        </div>
+                    </div>
+                </details>
             </li>
             <li class="feed-item">
-                <a class="feed-row" href="{{ get_url(path='@/humane_enough/_index.md') }}">
-                    <span class="feed-month">May</span>
-                    <span class="feed-title">Humane Enough?</span>
-                    <span class="feed-desc">Algorithmic control and autophobia.</span>
-                </a>
+                <details class="feed-dropdown">
+                    <summary class="feed-row">
+                        <span class="feed-month">May</span>
+                        <span class="feed-title">Humane Enough?</span>
+                        <span class="feed-desc">Algorithmic control and autophobia.</span>
+                        <span class="feed-toggle" aria-hidden="true"></span>
+                    </summary>
+                    <div class="feed-panel">
+                        <a class="feed-thumb" href="{{ get_url(path='@/humane_enough/_index.md') }}">
+                            <img src="/img/thumbnail/humaneenough.gif" alt="Humane Enough?" loading="lazy">
+                        </a>
+                        <div class="feed-panel-body">
+                            <p>An exploration of how algorithms, CAPTCHA, and surveillance shape human language and behavior. Visualizes the pressures of autophobia and conformity in digital spaces where being "humane enough" is the price of participation.</p>
+                            <a class="feed-open-link" href="{{ get_url(path='@/humane_enough/_index.md') }}">Open project &#8594;</a>
+                        </div>
+                    </div>
+                </details>
             </li>
             <li class="feed-item">
-                <a class="feed-row" href="{{ get_url(path='@/plural/_index.md') }}">
-                    <span class="feed-month">Feb</span>
-                    <span class="feed-title">Postmodern Plurality</span>
-                    <span class="feed-desc">Multi-narrative storytelling and the construction of experiences and interactive elements.</span>
-                </a>
+                <details class="feed-dropdown">
+                    <summary class="feed-row">
+                        <span class="feed-month">Feb</span>
+                        <span class="feed-title">Postmodern Plurality</span>
+                        <span class="feed-desc">Multi-narrative storytelling and the construction of experiences and interactive elements.</span>
+                        <span class="feed-toggle" aria-hidden="true"></span>
+                    </summary>
+                    <div class="feed-panel feed-panel--no-thumb">
+                        <div class="feed-panel-body">
+                            <p>An essay examining fragmented realities, multi-narrative storytelling, and interactive environments in computational design, drawing on Lyotard and McLuhan.</p>
+                            <a class="feed-open-link" href="{{ get_url(path='@/plural/_index.md') }}">Read essay &#8594;</a>
+                        </div>
+                    </div>
+                </details>
             </li>
         </ul>
     </div>
 </section>
+
+<script>
+(function () {
+    const toggleAllBtn = document.getElementById('feed-expand-all');
+    const items = Array.from(document.querySelectorAll('.feed-dropdown'));
+    if (!toggleAllBtn || !items.length) return;
+
+    function syncButton() {
+        const allOpen = items.every((el) => el.open);
+        toggleAllBtn.textContent = allOpen ? 'Collapse all' : 'Expand all';
+        toggleAllBtn.setAttribute('aria-expanded', String(allOpen));
+    }
+
+    toggleAllBtn.addEventListener('click', () => {
+        const shouldOpen = !items.every((el) => el.open);
+        items.forEach((el) => {
+            el.open = shouldOpen;
+        });
+        syncButton();
+    });
+
+    items.forEach((el) => el.addEventListener('toggle', syncButton));
+    syncButton();
+})();
+</script>
 
 {% endblock content %}

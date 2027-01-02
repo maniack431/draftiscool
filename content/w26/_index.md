@@ -1,6 +1,6 @@
 +++
-title = "Winter Exhibition 2026"
-description = "Exhibition Design for CEPT Winter Exhibition 2026"
+title = "Winter Exhibition"
+description = "Assistant Coordinator · Spatial design · 2026"
 template = "project-light.html"
 +++
 
@@ -45,7 +45,8 @@ For More Information and Images [Click here](/w26/exhibition)
 
 ### Role & Collaborators
 
-This exhibition was a collaborative effort in which I worked alongside Dinesh Abiram, the Exhibition Coordinator for the Faculty of Design and a professor specializing in semiotics and image studies. The show was executed in partnership with CEPT Exhibitions, led by Jay Thakkar, and the CEPT Workshop, led by Kaulav Bhagat, alongside on-site facilitators Mohd. Juned and Haarit Agarwal. Within this framework, I anchored the day-to-day design and execution for the Faculty of Design, authoring the spatial narrative, producing the architectural plans and layout drawings, directing the physical setup and fixture logistics for smooth operations, and serving as the primary link coordinating across faculty members, technical teams, and roughly 400 exhibiting students.
+I designed and ran the exhibition for the Faculty of Design with Dinesh Abiram, Exhibition Coordinator and professor of semiotics and image studies. I led day-to-day execution: writing the spatial narrative, drawing the plans and layouts, directing setup and fixtures, and coordinating faculty, technical teams and about 400 students. <br>
+Produced with CEPT Exhibitions (led by Jay Thakkar) and the CEPT Workshop (led by Kaulav Bhagat), with on-site facilitators Mohd. Juned and Haarit Agarwal.
 
 <!-- ### What is Winter Exhibition?
 

@@ -9,21 +9,21 @@ template = "project-light.html"
 
 ### Introduction
 
-Khadi has traditionally been viewed as outdated, ceremonial, and disconnected from modern youth. To fix this, KVIC launched Shaan—a contemporary apparel sub-brand focused on daily essentials. It completely ditches the rustic heritage vibe for a sharp, modern visual identity with high-contrast typography and minimalist layouts, making sustainable fashion relevant for today's audience.
+Khadi is often seen as outdated, ceremonial and distant from young people. This concept project imagines Shaan, a KVIC sub-brand of everyday clothing that makes Khadi feel current.
 
-This identity reimagines the handspun ecosystem from the ground up. Stripping away the expected earthy aesthetics, we built a design system anchored in structural typography, high-contrast color, and raw minimalism. From tactile garment tags to digital touchpoints, the execution completely redefines Khadi for today's ambitious youth.
+The identity drops the expected earthy, rustic look for structured type, high-contrast colour and minimal layouts, carried from garment tags to digital touchpoints.
 
 ### Visual System
 
 #### Vibrant. High-Contrast. Non-Traditional.
 
-We deliberately subvert the dull, earthy expectations of sustainable fashion by electrifying heritage shades—Gulaal, Indigo and a pop of Turmeric Yellow—into sharp, confident statements of everyday expression.
+Heritage shades (Gulaal, Indigo and a pop of Turmeric Yellow) are pushed into sharp, confident colour for everyday wear.
 
 <a href="/img/shaan/2.jpg"><img width="800" src="/img/shaan/2.jpg" alt="Shaan Color System" /></a>
 
 #### Fluid Lines. Sharp Expression.
 
-Confident, sharp, and unapologetically non-traditional. Our typography mirrors the effortless flow of the Shaan's symbol, using crisp, flared terminals of Ceraph to bridge fluid movement with aggressive, structural clarity.
+The type echoes the flow of the Shaan symbol. Ceraph's crisp, flared terminals balance that movement with a firm structure.
 
 <a href="/img/shaan/3.jpg"><img width="800" src="/img/shaan/3.jpg" alt="Shaan Typography" /></a>
 

@@ -1,6 +1,6 @@
 +++
 title = "PlayStruct Jr."
-description = "A Playful Act Of Building, Discovery, And Interaction."
+description = "A Playful Act Of Building, Discovery, And Interaction · 2026"
 template = "project-light.html"
 +++
 
@@ -8,15 +8,15 @@ template = "project-light.html"
 
 ### Introduction
 
-PlayStruct Junior is a modular, construction-based furniture system intentionally designed for kids aged 5–7. It transforms the traditionally passive act of assembling furniture into a vibrant journey of building, discovery, and active interaction.
+PlayStruct Jr. is a modular, construction-based furniture system for children aged 5–7. It turns furniture assembly, usually a passive chore handled by adults, into a process of building, discovery and play.
 
-Featuring over 4+ core archetypes and 10+ customizable configurations, PlayStruct Junior grows with your child’s imagination. It’s not just about giving them a place to sit or draw, it's about inviting them to co-create their own environment, turning everyday furniture into an interactive playground of cognitive development and spatial discovery.
+The system offers more than a place to sit or draw. It invites children to co-create their surroundings and reshape them as their ideas change.
 
 ### Concept
 
-How do we bridge the gap between static utility and dynamic imagination? Our journey began by completely dismantling and decoding two everyday concepts: "furniture" and "play."
+How can the gap between static utility and active imagination be bridged? The project began by dismantling and decoding two everyday ideas: furniture and play.
 
-We realized that furniture doesn't have to be a finished product delivered to a room—it can be a starting point. Somewhere along the line, the breakthrough happened: we shifted our focus from the final object to the act of assembly itself. For a child aged 5–7, the process of putting things together, testing boundaries, and having creative autonomy over their own space is the ultimate form of play.
+Furniture does not have to arrive in a room as a finished product. It can be a starting point. This moved the focus from the final object to the act of putting it together. For a young child, assembling, testing limits and having some say over their own space can be play in itself.
 
 <a href="/img/playstruct/struct_1.jpg"><img width="100%" src="/img/playstruct/struct_1.jpg" alt="Material Strategy" /></a>
 
@@ -24,7 +24,9 @@ We realized that furniture doesn't have to be a finished product delivered to a 
 
 ### Assembly
 
-Assembly is the main event. These four foundational configurations show just how easily the modular components click, lock, and stack together. By following simple, color-coded visual paths, kids can independently tear down and rebuild their furniture to match the day's adventure.
+Assembly is the main event. Four foundational configurations show how the modular parts click, lock and stack together.
+
+Paths are designed to help children take a piece apart and rebuild it to suit the day's adventure. The same assembly logic carries across every variation, so what is learned on one build applies to the next.
 <!-- <a href="/img/playstruct/struct_3.jpg"><img width="800" src="/img/playstruct/struct_3.jpg" alt="Material Strategy" /></a> -->
 {{ gallery(dir="/img/playstruct/grid/", images=["play_3.jpg", "play_4.jpg", "play_5.jpg"]) }}
 
@@ -40,10 +42,10 @@ Images of various configurations achieved through the system, assembled followin
 
 ### Assembly Video
 
-Press play to see the modular mechanics up close. This short clip demonstrates the intuitive flow of the joint system, showing how components lock together to form stable, configurations.
+A short look at how the parts lock together into stable forms.
 
 <iframe width="100%" height="600" src="https://www.youtube.com/embed/pLWgez4-xuw?si=A5T4FjhA2yWvy-jx" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 ### Collaborators
 
-PlayStruct Junior was brought to life through a collaborative partnership between Sahib Singh, Pranav Jain and Anushree. Combining our backgrounds in physical prototyping, spatial systems, and creative interaction, we worked iteratively to transform a raw concept into a living, tactile furniture ecosystem for the next generation of builders.
+PlayStruct Jr. was developed by Sahib Singh, Pranav Jain and Anushree, bringing together physical prototyping, spatial systems and interaction through repeated rounds of work.

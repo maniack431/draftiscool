@@ -10,7 +10,7 @@
         {% elif page.extra.back_url %}
         <a class="back-link" href="{{ page.extra.back_url }}">{{ page.extra.back_label | default(value='Index') }}</a>
         {% else %}
-        <a class="back-link" href="{{ get_url(path='@/wanderings/_index.md') }}">Wanderings</a>
+        <a class="back-link" href="{{ get_url(path='@/_index.md') }}">Index</a>
         {% endif %}
     </div>
     {% if page.title %}
@@ -20,9 +20,9 @@
     {% endif %}
 
     {% if page.description %}
-    <p class="project-lead">{{ page.description }}</p>
+    <p class="project-lead">{{ page.description | safe }}</p>
     {% elif section.description %}
-    <p class="project-lead">{{ section.description }}</p>
+    <p class="project-lead">{{ section.description | safe }}</p>
     {% endif %}
 </header>
 
@@ -33,6 +33,46 @@
 {{ section.content | safe }}
 {% endif %}
 </article>
+
+{% if section is defined and section.relative_path %}
+{% set project_paths = ["w26/_index.md", "shaan/_index.md", "joint/_index.md", "playstruct/_index.md", "module01/_index.md", "humane_enough/_index.md", "plural/_index.md"] %}
+{% set project_titles = ["WE26: Exhibition Design", "Identity for KVIC's Shaan", "Joint", "PlayStruct Jr.", "Module 01", "Humane Enough?", "Postmodern Plurality"] %}
+{% set_global current_idx = -1 %}
+{% for p in project_paths %}
+    {% if p == section.relative_path %}
+        {% set_global current_idx = loop.index0 %}
+    {% endif %}
+{% endfor %}
+{% if current_idx >= 0 %}
+<nav class="project-nav" aria-label="Project navigation">
+    {% if current_idx > 0 %}
+    {% set prev_idx = current_idx - 1 %}
+    <a class="project-nav-link project-nav-link--prev" href="{{ get_url(path='@/' ~ project_paths[prev_idx]) }}">
+        <svg class="project-nav-arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M13 8H3M7 4l-4 4 4 4" />
+        </svg>
+        <span class="project-nav-text">
+            <span class="project-nav-label">Previous</span>
+            <span class="project-nav-title">{{ project_titles[prev_idx] }}</span>
+        </span>
+    </a>
+    {% endif %}
+    {% set last_idx = project_paths | length - 1 %}
+    {% if current_idx < last_idx %}
+    {% set next_idx = current_idx + 1 %}
+    <a class="project-nav-link project-nav-link--next" href="{{ get_url(path='@/' ~ project_paths[next_idx]) }}">
+        <span class="project-nav-text">
+            <span class="project-nav-label">Next</span>
+            <span class="project-nav-title">{{ project_titles[next_idx] }}</span>
+        </span>
+        <svg class="project-nav-arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M3 8h10M9 4l4 4-4 4" />
+        </svg>
+    </a>
+    {% endif %}
+</nav>
+{% endif %}
+{% endif %}
 </div>
 
 <script>
